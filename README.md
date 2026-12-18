@@ -2,7 +2,7 @@
 
 A Streamlit web app that predicts whether a mobile subscriber will leave the operator (churn) by month 12, based on their activity in the first 9 months.
 
-**Live app:** []
+**Live app:** [https://churn-predictor-29urvseytfexsljwqx9tqn.streamlit.app/]
 
 ## Model
 
